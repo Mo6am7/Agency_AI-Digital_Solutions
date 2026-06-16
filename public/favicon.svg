@@ -1,0 +1,24 @@
+<svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="grad2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="512" height="512" rx="128" fill="#030712"/>
+  
+  <!-- Abstract A shape for Agency AI -->
+  <path d="M256 110 L390 400 H304 L256 288 L208 400 H122 L256 110Z" fill="url(#grad1)"/>
+  
+  <!-- Inner geometric cutout to make it look futuristic -->
+  <path d="M256 180 L280 240 H232 L256 180Z" fill="#030712"/>
+  
+  <!-- AI Sparkle/Stars -->
+  <path d="M 390 100 Q 390 150 440 150 Q 390 150 390 200 Q 390 150 340 150 Q 390 150 390 100 Z" fill="url(#grad2)"/>
+  <path d="M 120 220 Q 120 250 150 250 Q 120 250 120 280 Q 120 250 90 250 Q 120 250 120 220 Z" fill="#f472b6"/>
+</svg>
